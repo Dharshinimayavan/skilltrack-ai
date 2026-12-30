@@ -1,5 +1,9 @@
 # SkillTrack AI
 
+## 🚀 Live Demo
+
+[**Visit SkillTrack AI Website**](https://skilltrack-ai-three.vercel.app/)
+
 ## Architecture
 React (Vite, Tailwind, Recharts) -> REST /api with JWT -> Express -> Mongoose -> MongoDB
 Express -> scoring engine (always) -> AI API (optional written feedback)
